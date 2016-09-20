@@ -9,8 +9,8 @@ Tasks and features
   - Solve the library problem
     - Try turning off global snowflake (@peteyblueeyes)
     - Try doing call-back saturation (@Kraks)
-- Polish up `jaam-tool coverage2`
-  - Evaluate "scallop" for option arsing (@pdarragh)
+- Polish up `jaam-tool coverage2` (@pdarragh)
+- Evaluate "scallop" for option arsing (@pdarragh)
 - Intercept "main" class from apps
   - Maybe create a jaam file that records the name of the main class
     
@@ -22,3 +22,7 @@ Tasks and features
   - Where to do decompiling?  Interpreter?  Visualizer?  Extra tool? (I think the extra tool might be best)
 - Defeat the code obfuscation by the red team
   - Do we know that they will continue doing this?
+- Analyzer
+  - I'm blanking on this.  To be filled in.
+- Visualizer
+  - Put that big list of feature requests here.
