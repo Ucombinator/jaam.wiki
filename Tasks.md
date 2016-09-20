@@ -16,6 +16,11 @@ Tasks and features
     
     The workflow would be to create a "start up" jaam file that contains everything needed to analyze the app (e.g., contains all the jar files, points to the main class, etc.).  Then the interpreter would take just this jaam file as argument.  Thus, when running the analyzer, we don't have to futz around with specifying classpaths or main classes.  (We could also have a tool that runs the app based on the jaam file.  It might make testing some apps easier.)
 
+    - Tool to intercept calls to `java` in docker files. (@webyrd)
+
+      Use the "Java Tools" api to add an "agent".  Either with JAVA_TOOLS_OPTIONS environment variable or command line option to `java`.
+      
+
 - Put a Java version check in the header of jaam files
 - Show decompiled code in visualizer
   - Which decompiler? Procyon?
